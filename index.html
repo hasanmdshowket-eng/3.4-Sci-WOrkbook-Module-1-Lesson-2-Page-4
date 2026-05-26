@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Module 1 Lesson 2: Answer Key & Study Guide</title>
+    <!-- Tailwind CSS for modern structure -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        academyBlue: '#0F172A',
+                        academyGold: '#D97706',
+                        academyCream: '#FDFBF7',
+                        thaiBlue: '#1E40AF',
+                    },
+                }
+            }
+        }
+    </script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Sarabun:wght@300;400;600;700&display=swap');
+        
+        /* Times New Roman / Serif styling across academic elements */
+        .academic-font {
+            font-family: 'Times New Roman', Times, Baskerville, Georgia, 'Playfair Display', serif;
+        }
+        
+        /* Thai support font */
+        .thai-font {
+            font-family: 'Sarabun', sans-serif;
+        }
+
+        /* Subtle glowing elements */
+        .glow-gold {
+            box-shadow: 0 0 15px rgba(217, 119, 6, 0.15);
+        }
+
+        .line-connection {
+            transition: all 0.5s ease-in-out;
+        }
+
+        /* Printing adjustments */
+        @media print {
+            .no-print {
+                display: none !important;
+            }
+            body {
+                background-color: white !important;
+                color: black !important;
+            }
+            .print-card {
+                border: 1px solid #ccc !important;
+                box-shadow: none !important;
+                background: white !important;
+            }
+        }
+    </style>
+</head>
+<body class="bg-[#F8F6F0] text-slate-800 min-h-screen pb-16 academic-font">
+
+    <!-- HEADER / NAVIGATION -->
+    <header class="bg-slate-900 text-white py-8 px-6 border-b-4 border-amber-600 glow-gold">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+            <div>
+                <div class="flex items-center gap-2 text-amber-500 font-semibold uppercase tracking-wider text-sm mb-1">
+                    <span class="px-2 py-0.5 bg-amber-600/20 rounded border border-amber-500/30">Module 1 • Lesson 2</span>
+                    <span>Teacher's Answer Guide</span>
+                </div>
+                <h1 class="text-3xl md:text-4xl font-bold tracking-tight text-amber-100">
+                    Use of Science & Technology in Different Industries
+                </h1>
+                <p class="text-slate-300 text-sm md:text-base mt-2 thai-font font-light">
+                    เฉลยใบงานและสื่อการสอนความแตกต่างระหว่างยุคสารสนเทศกับยุคปัญญาประดิษฐ์ — <span class="italic text-amber-400">Grade 9 Bilingual (EP)</span>
+                </p>
+            </div>
+            
+            <div class="flex flex-wrap gap-2 no-print">
+                <button onclick="toggleAllAnswers()" class="px-4 py-2 bg-amber-600 hover:bg-amber-700 text-white rounded-md shadow-md flex items-center gap-2 transition-all font-semibold text-sm">
+                    <i data-lucide="eye" class="w-4 h-4"></i>
+                    <span>Toggle All Keys / สลับเฉลยทั้งหมด</span>
+                </button>
+                <button onclick="window.print()" class="px-4 py-2 bg-slate-700 hover:bg-slate-600 text-amber-100 rounded-md shadow-md flex items-center gap-2 transition-all font-semibold text-sm">
+                    <i data-lucide="printer" class="w-4 h-4"></i>
+                    <span>Print Sheet / พิมพ์ใบงาน</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 mt-8 grid grid-cols-1 gap-12">
+
+        <!-- PART 1: VOCABULARY REVIEW (MATCHING) -->
+        <section class="bg-white rounded-xl shadow-md border border-slate-200 overflow-hidden print-card">
+            <!-- Section Header -->
+            <div class="bg-slate-800 text-white p-6 border-b border-slate-700 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
+                <div>
+                    <h2 class="text-2xl font-bold text-amber-100 flex items-center gap-2">
+                        <span class="px-2.5 py-1 bg-amber-600 text-slate-900 text-xs rounded-full font-bold">Mo1-L2</span>
+                        Vocabulary Review
+                    </h2>
+                    <p class="text-xs text-slate-300 mt-1 thai-font">
+                        คำแนะนำ: จับคู่คำศัพท์ในคอลัมน์ A กับความหมายที่ถูกต้องในคอลัมน์ B (ให้นักเรียนชั้น ม.9 เข้าใจรากศัพท์)
+                    </p>
+                </div>
+                <!-- Interactive Controls -->
+                <div class="flex gap-2 no-print">
+                    <button onclick="checkMatchPractice()" class="px-3 py-1.5 bg-sky-700 hover:bg-sky-600 text-white rounded text-xs flex items-center gap-1 transition-all">
+                        <i data-lucide="check-circle" class="w-3.5 h-3.5"></i> Check Match / ตรวจทาน
+                    </button>
+                    <button onclick="resetMatchPractice()" class="px-3 py-1.5 bg-slate-200 hover:bg-slate-300 text-slate-700 rounded text-xs flex items-center gap-1 transition-all">
+                        <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i> Reset / ตั้งค่าใหม่
+                    </button>
+                </div>
+            </div>
+
+            <div class="p-6">
+                <!-- Dual-Language Alert Box -->
+                <div class="mb-6 p-4 bg-amber-50 border-l-4 border-amber-500 rounded-r text-sm text-amber-900 thai-font">
+                    <p class="font-bold flex items-center gap-2">
+                        <i data-lucide="info" class="w-4 h-4 text-amber-600"></i>
+                        คำชี้แจงสำหรับนักเรียนหลักสูตรสองภาษา (Bilingual Study Tip):
+                    </p>
+                    <p class="mt-1 leading-relaxed text-slate-700">
+                        ให้นักเรียนสังเกตคำสำคัญ (Key Words) เช่น <strong>natural world</strong> ในคำว่า Science, 
+                        <strong>tools</strong> ใน Technology, <strong>new method</strong> ใน Innovation, 
+                        <strong>minimal human help</strong> ใน Automation, และ <strong>area of business</strong> ใน Industry เพื่อช่วยในการจดจำคำศัพท์อย่างแม่นยำ
+                    </p>
+                </div>
+
+                <!-- Interactive Table Layout -->
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 relative">
+                    
+                    <!-- Left Side: Terms (Column A) -->
+                    <div>
+                        <h3 class="text-lg font-bold text-slate-700 border-b pb-2 mb-4 flex justify-between">
+                            <span>Column A: Term (คำศัพท์)</span>
+                            <span class="text-xs font-normal text-slate-400">Select a card, then choose its matching definition</span>
+                        </h3>
+                        
+                        <div class="space-y-3" id="terms-container">
+                            <!-- Term 1 -->
+                            <div data-id="1" class="term-card p-4 rounded-lg border-2 border-slate-100 bg-slate-50 hover:border-amber-300 transition-all cursor-pointer flex justify-between items-center" onclick="selectTerm(1)">
+                                <div class="flex-1">
+                                    <div class="flex items-center gap-2">
+                                        <span class="w-6 h-6 rounded-full bg-slate-200 text-slate-700 flex items-center justify-center font-bold text-xs" id="index-badge-1">___</span>
+                                        <span class="text-lg font-semibold text-slate-900">1. Science</span>
+                                        <button onclick="speakText('Science')" class="p-1 hover:bg-slate-200 rounded text-slate-500 no-print" title="Listen Pronunciation">
+                                            <i data-lucide="volume-2" class="w-3.5 h-3.5"></i>
+                                        </button>
+                                    </div>
+                                    <p class="text-xs text-slate-500 mt-1 thai-font font-light">วิทยาศาสตร์ - การสืบเสาะหาความรู้ในธรรมชาติ</p>
+                                </div>
+                                <div class="feedback-icon hidden text-emerald-600">
+                                    <i data-lucide="check-circle-2" class="w-5 h-5"></i>
+                                </div>
+                            </div>
+
+                            <!-- Term 2 -->
+                            <div data-id="2" class="term-card p-4 rounded-lg border-2 border-slate-100 bg-slate-50 hover:border-amber-300 transition-all cursor-pointer flex justify-between items-center" onclick="selectTerm(2)">
+                                <div class="flex-1">
+                                    <div class="flex items-center gap-2">
+                                        <span class="w-6 h-6 rounded-full bg-slate-200 text-slate-700 flex items-center justify-center font-bold text-xs" id="index-badge-2">___</span>
+                                        <span class="text-lg font-semibold text-slate-900">2. Technology</span>
+                                        <button onclick="speakText('Technology')" class="p-1 hover:bg-slate-200 rounded text-slate-500 no-print" title="Listen Pronunciation">
+                                            <i data-lucide="volume-2" class="w-3.5 h-3.5"></i>
+                                        </button>
+                                    </div>
+                                    <p class="text-xs text-slate-500 mt-1 thai-font font-light">เทคโนโลยี - การประยุกต์ใช้วิทยาศาสตร์เพื่อสร้างเครื่องมือ</p>
+                                </div>
+                                <div class="feedback-icon hidden text-emerald-600">
+                                    <i data-lucide="check-circle-2" class="w-5 h-5"></i>
+                                </div>
+                            </div>
+
+                            <!-- Term 3 -->
+                            <div data-id="3" class="term-card p-4 rounded-lg border-2 border-slate-100 bg-slate-50 hover:border-amber-300 transition-all cursor-pointer flex justify-between items-center" onclick="selectTerm(3)">
+                                <div class="flex-1">
+                                    <div class="flex items-center gap-2">
+                                        <span class="w-6 h-6 rounded-full bg-slate-200 text-slate-700 flex items-center justify-center font-bold text-xs" id="index-badge-3">___</span>
+                                        <span class="text-lg font-semibold text-slate-900">3. Innovation</span>
+                                        <button onclick="speakText('Innovation')" class="p-1 hover:bg-slate-200 rounded text-slate-500 no-print" title="Listen Pronunciation">
+                                            <i data-lucide="volume-2" class="w-3.5 h-3.5"></i>
+                                        </button>
+                                    </div>
+                                    <p class="text-xs text-slate-500 mt-1 thai-font font-light">นวัตกรรม - สิ่งประดิษฐ์หรือวิธีการริเริ่มใหม่ๆ</p>
+                                </div>
+                                <div class="feedback-icon hidden text-emerald-600">
+                                    <i data-lucide="check-circle-2" class="w-5 h-5"></i>
+                                </div>
+                            </div>
+
+                            <!-- Term 4 -->
+                            <div data-id="4" class="term-card p-4 rounded-lg border-2 border-slate-100 bg-slate-50 hover:border-amber-300 transition-all cursor-pointer flex justify-between items-center" onclick="selectTerm(4)">
+                                <div class="flex-1">
+                                    <div class="flex items-center gap-2">
+                                        <span class="w-6 h-6 rounded-full bg-slate-200 text-slate-700 flex items-center justify-center font-bold text-xs" id="index-badge-4">___</span>
+                                        <span class="text-lg font-semibold text-slate-900">4. Automation</span>
+                                        <button onclick="speakText('Automation')" class="p-1 hover:bg-slate-200 rounded text-slate-500 no-print" title="Listen Pronunciation">
+                                            <i data-lucide="volume-2" class="w-3.5 h-3.5"></i>
+                                        </button>
+                                    </div>
+                                    <p class="text-xs text-slate-500 mt-1 thai-font font-light">ระบบอัตโนมัติ - การใช้เครื่องทำงานโดยอาศัยกำลังมนุษย์น้อยที่สุด</p>
+                                </div>
+                                <div class="feedback-icon hidden text-emerald-600">
+                                    <i data-lucide="check-circle-2" class="w-5 h-5"></i>
+                                </div>
+                            </div>
+
+                            <!-- Term 5 -->
+                            <div data-id="5" class="term-card p-4 rounded-lg border-2 border-slate-100 bg-slate-50 hover:border-amber-300 transition-all cursor-pointer flex justify-between items-center" onclick="selectTerm(5)">
+                                <div class="flex-1">
+                                    <div class="flex items-center gap-2">
+                                        <span class="w-6 h-6 rounded-full bg-slate-200 text-slate-700 flex items-center justify-center font-bold text-xs" id="index-badge-5">___</span>
+                                        <span class="text-lg font-semibold text-slate-900">5. Industry</span>
+                                        <button onclick="speakText('Industry')" class="p-1 hover:bg-slate-200 rounded text-slate-500 no-print" title="Listen Pronunciation">
+                                            <i data-lucide="volume-2" class="w-3.5 h-3.5"></i>
+                                        </button>
+                                    </div>
+                                    <p class="text-xs text-slate-500 mt-1 thai-font font-light">อุตสาหกรรม - กลุ่มธุรกิจหรือภาคการผลิตและบริการหลัก</p>
+                                </div>
+                                <div class="feedback-icon hidden text-emerald-600">
+                                    <i data-lucide="check-circle-2" class="w-5 h-5"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Side: Definitions (Column B) -->
+                    <div>
+                        <h3 class="text-lg font-bold text-slate-700 border-b pb-2 mb-4">
+                            Column B: Definition (ความหมาย)
+                        </h3>
+                        
+                        <div class="space-y-3" id="definitions-container">
+                            <!-- Def A (Automation) -->
+                            <div data-letter="A" class="definition-card p-4 rounded-lg border-2 border-slate-100 bg-white hover:border-slate-300 transition-all cursor-pointer" onclick="selectDefinition('A')">
+                                <div class="flex justify-between items-start">
+                                    <span class="px-2 py-0.5 bg-slate-100 rounded text-sm font-bold text-slate-800">A</span>
+                                    <span class="text-xs font-bold text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded uppercase hidden answer-badge">Match: Automation (#4)</span>
+                                </div>
+                                <p class="text-sm mt-1 text-slate-800 font-medium">The use of technology to operate machines with minimal human help.</p>
+                                <p class="text-xs text-slate-500 mt-1.5 thai-font leading-relaxed border-t pt-1.5 border-dashed border-slate-100">
+                                    การใช้เทคโนโลยีเพื่อใช้งานเครื่องจักรโดยมีมนุษย์ช่วยเหลือและควบคุมดูแลน้อยที่สุด
+                                </p>
+                            </div>
+
+                            <!-- Def B (Innovation) -->
+                            <div data-letter="B" class="definition-card p-4 rounded-lg border-2 border-slate-100 bg-white hover:border-slate-300 transition-all cursor-pointer" onclick="selectDefinition('B')">
+                                <div class="flex justify-between items-start">
+                                    <span class="px-2 py-0.5 bg-slate-100 rounded text-sm font-bold text-slate-800">B</span>
+                                    <span class="text-xs font-bold text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded uppercase hidden answer-badge">Match: Innovation (#3)</span>
+                                </div>
+                                <p class="text-sm mt-1 text-slate-800 font-medium">The process of creating a new method or product.</p>
+                                <p class="text-xs text-slate-500 mt-1.5 thai-font leading-relaxed border-t pt-1.5 border-dashed border-slate-100">
+                                    กระบวนการสร้างสรรค์รูปแบบการทำงาน นวัตกรรม หรือผลิตภัณฑ์รูปแบบใหม่ๆ ขึ้นมาใช้ประโยชน์
+                                </p>
+                            </div>
+
+                            <!-- Def C (Science) -->
+                            <div data-letter="C" class="definition-card p-4 rounded-lg border-2 border-slate-100 bg-white hover:border-slate-300 transition-all cursor-pointer" onclick="selectDefinition('C')">
+                                <div class="flex justify-between items-start">
+                                    <span class="px-2 py-0.5 bg-slate-100 rounded text-sm font-bold text-slate-800">C</span>
+                                    <span class="text-xs font-bold text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded uppercase hidden answer-badge">Match: Science (#1)</span>
+                                </div>
+                                <p class="text-sm mt-1 text-slate-800 font-medium">The study of the natural world to discover new knowledge.</p>
+                                <p class="text-xs text-slate-500 mt-1.5 thai-font leading-relaxed border-t pt-1.5 border-dashed border-slate-100">
+                                    การเรียนรู้และศึกษาสิ่งต่างๆ ในธรรมชาติรอบตัว เพื่อแสวงหาความรู้และความจริงใหม่ๆ
+                                </p>
+                            </div>
+
+                            <!-- Def D (Industry) -->
+                            <div data-letter="D" class="definition-card p-4 rounded-lg border-2 border-slate-100 bg-white hover:border-slate-300 transition-all cursor-pointer" onclick="selectDefinition('D')">
+                                <div class="flex justify-between items-start">
+                                    <span class="px-2 py-0.5 bg-slate-100 rounded text-sm font-bold text-slate-800">D</span>
+                                    <span class="text-xs font-bold text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded uppercase hidden answer-badge">Match: Industry (#5)</span>
+                                </div>
+                                <p class="text-sm mt-1 text-slate-800 font-medium">A major area of business, like healthcare or agriculture.</p>
+                                <p class="text-xs text-slate-500 mt-1.5 thai-font leading-relaxed border-t pt-1.5 border-dashed border-slate-100">
+                                    กลุ่มประเภทงานธุรกิจหรืออุตสาหกรรมขนาดใหญ่ เช่น การสาธารณสุข การบริการ หรือการเกษตรกรรม
+                                </p>
+                            </div>
+
+                            <!-- Def E (Technology) -->
+                            <div data-letter="E" class="definition-card p-4 rounded-lg border-2 border-slate-100 bg-white hover:border-slate-300 transition-all cursor-pointer" onclick="selectDefinition('E')">
+                                <div class="flex justify-between items-start">
+                                    <span class="px-2 py-0.5 bg-slate-100 rounded text-sm font-bold text-slate-800">E</span>
+                                    <span class="text-xs font-bold text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded uppercase hidden answer-badge">Match: Technology (#2)</span>
+                                </div>
+                                <p class="text-sm mt-1 text-slate-800 font-medium">The application of scientific knowledge to create tools and solve problems.</p>
+                                <p class="text-xs text-slate-500 mt-1.5 thai-font leading-relaxed border-t pt-1.5 border-dashed border-slate-100">
+                                    การประยุกต์และใช้องค์ความรู้ทางวิทยาศาสตร์เพื่อผลิตเครื่องมือและแก้ไขปัญหาในเชิงปฏิบัติ
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Live Answer Key Status Banner -->
+                <div class="mt-6 p-4 bg-slate-100 rounded-lg border border-slate-300 flex flex-col md:flex-row justify-between items-center gap-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-3 h-3 bg-emerald-500 rounded-full animate-ping"></div>
+                        <span class="font-bold text-sm text-slate-700 thai-font">
+                            เฉลยสำหรับตารางข้างต้น: <span class="text-amber-700 font-mono text-lg ml-2">1 - C,  2 - E,  3 - B,  4 - A,  5 - D</span>
+                        </span>
+                    </div>
+                    <button onclick="revealAllVocabularyAnswers()" class="px-4 py-2 bg-slate-900 text-amber-400 border border-amber-500 hover:bg-amber-500 hover:text-slate-950 rounded transition-all text-xs font-bold flex items-center gap-2">
+                        <i data-lucide="eye" class="w-4 h-4"></i> Show Quick Answer Map / แสดงเฉลยทันที
+                    </button>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- PART 2: KEY CONCEPT ORGANIZER -->
+        <section class="bg-white rounded-xl shadow-md border border-slate-200 overflow-hidden print-card">
+            <!-- Section Header -->
+            <div class="bg-slate-800 text-white p-6 border-b border-slate-700">
+                <h2 class="text-2xl font-bold text-amber-100 flex items-center gap-2">
+                    <span class="px-2.5 py-1 bg-amber-600 text-slate-900 text-xs rounded-full font-bold">Mo1-L2</span>
+                    Key Concept Organizer: Communication Evolution
+                </h2>
+                <p class="text-xs text-slate-300 mt-1 thai-font">
+                    คำสั่ง: ให้นักเรียนสังเกตการเปลี่ยนแปลงด้านเทคโนโลยีการสื่อสารระหว่าง <strong>ยุคสารสนเทศ (Age of Information)</strong> และ <strong>ยุคปัญญาประดิษฐ์ (Age of Intelligence)</strong>
+                </p>
+            </div>
+
+            <!-- Side-by-Side Visual Comparison cards -->
+            <div class="p-6 grid grid-cols-1 md:grid-cols-2 gap-8 bg-slate-50">
+                
+                <!-- CARD 1: AGE OF INFORMATION -->
+                <div class="bg-white rounded-xl border border-slate-300 shadow-sm overflow-hidden flex flex-col justify-between">
+                    <div>
+                        <!-- Header Era -->
+                        <div class="bg-slate-700 text-amber-100 p-4 border-b border-slate-200">
+                            <span class="text-xs bg-slate-800 text-amber-400 px-2 py-1 rounded font-bold uppercase tracking-wider">Era 1</span>
+                            <h3 class="text-xl font-bold mt-1">Age of Information</h3>
+                            <span class="text-xs text-slate-300 block font-mono">Period: 1950 – 2000</span>
+                        </div>
+
+                        <!-- Graphical Asset Container (SVG illustration of 80s/90s PC and Dial Phone) -->
+                        <div class="bg-sky-50/50 p-6 flex justify-center items-center border-b border-slate-100 relative h-64">
+                            <!-- Premium Custom Built Retro Technology SVG -->
+                            <svg class="w-52 h-52 text-slate-700" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <!-- Background Circle -->
+                                <circle cx="100" cy="100" r="85" fill="#e0f2fe" />
+                                <circle cx="100" cy="100" r="80" stroke="#bae6fd" stroke-width="2" stroke-dasharray="4 4" />
+                                
+                                <!-- Retro CRT Monitor Desktop -->
+                                <!-- Base stand -->
+                                <path d="M70 120 L110 120 L105 135 L75 135 Z" fill="#94a3b8" stroke="#475569" stroke-width="2" />
+                                <rect x="50" y="135" width="80" height="8" rx="2" fill="#cbd5e1" stroke="#475569" stroke-width="2" />
+                                <!-- Monitor Body -->
+                                <rect x="40" y="55" width="100" height="70" rx="10" fill="#cbd5e1" stroke="#475569" stroke-width="3" />
+                                <!-- Bezel line inside monitor -->
+                                <rect x="46" y="61" width="88" height="58" rx="6" fill="#94a3b8" />
+                                <!-- CRT Screen emission -->
+                                <rect x="50" y="65" width="80" height="50" rx="3" fill="#022c22" stroke="#475569" stroke-width="1" />
+                                <!-- Glow Text Lines (Simulation of old text-only prompt) -->
+                                <rect x="56" y="72" width="45" height="4" rx="1" fill="#22c55e" />
+                                <rect x="56" y="80" width="30" height="4" rx="1" fill="#22c55e" />
+                                <rect x="56" y="88" width="55" height="4" rx="1" fill="#22c55e" />
+                                <rect x="56" y="96" width="20" height="4" rx="1" fill="#22c55e" />
+                                <circle cx="120" cy="105" r="3" fill="#ef4444" />
+                                
+                                <!-- Keyboard -->
+                                <path d="M45 145 L135 145 L130 155 L50 155 Z" fill="#cbd5e1" stroke="#475569" stroke-width="2" />
+                                <line x1="55" y1="150" x2="125" y2="150" stroke="#64748b" stroke-width="2" stroke-dasharray="2 2" />
+
+                                <!-- Floppy Disk (3.5 inch) -->
+                                <g transform="translate(135, 110)">
+                                    <rect x="0" y="0" width="35" height="35" rx="3" fill="#1e293b" stroke="#000" stroke-width="1.5" />
+                                    <rect x="6" y="15" width="23" height="20" fill="#f8fafc" />
+                                    <rect x="10" y="0" width="15" height="8" fill="#94a3b8" />
+                                    <!-- Label mark -->
+                                    <rect x="10" y="20" width="15" height="10" fill="#ef4444" opacity="0.8"/>
+                                </g>
+
+                                <!-- Rotary Phone Element (Connecting wires representing 90s connection) -->
+                                <path d="M40 100 Q 20 110 30 130 T 45 150" stroke="#3b82f6" stroke-width="2" fill="none" stroke-dasharray="3 3"/>
+                            </svg>
+                            <span class="absolute bottom-3 right-4 bg-slate-900 text-amber-400 font-mono text-[10px] px-2 py-0.5 rounded">Handout Graphic</span>
+                        </div>
+
+                        <!-- Brief Descriptions section (Editable & Answer Key View) -->
+                        <div class="p-6">
+                            <h4 class="font-bold text-lg text-slate-800 flex items-center gap-2">
+                                <i data-lucide="file-text" class="w-5 h-5 text-amber-600"></i>
+                                Handdrawn Concept / Brief Description:
+                            </h4>
+                            
+                            <div class="mt-4 p-4 rounded-lg bg-amber-50/50 border border-amber-200/60 leading-relaxed text-slate-800">
+                                <div class="font-bold text-xs uppercase tracking-wide text-amber-800 mb-1">Answer Key Outline (English):</div>
+                                <p class="text-sm">
+                                    "Students should draw an old desktop computer with a CRT screen, a floppy disk, or an old dial/brick telephone. During this era, communication relied on <strong class="text-slate-900">one-way or slow two-way internet (Web 1.0)</strong>, desktop emails, and traditional copper telephone wires to connect families and simple servers."
+                                </p>
+                                
+                                <div class="mt-4 pt-4 border-t border-dashed border-amber-300/60 font-bold text-xs uppercase tracking-wide text-amber-800 mb-1 thai-font">
+                                    แนวทางคำตอบเฉลยภาษาไทย (Thai Guide):
+                                </div>
+                                <p class="text-xs text-slate-700 leading-relaxed thai-font">
+                                    นักเรียนสามารถวาดภาพ <strong>คอมพิวเตอร์ตั้งโต๊ะรุ่นเก่า (จอหนา CRT) แผ่นดิสก์ หรือโทรศัพท์มือถือรุ่นกระดูกหมู/โทรศัพท์แบบหมุนสาย</strong> 
+                                    โดยคำอธิบายควรระบุว่า: ยุคนี้เป็นยุคที่เริ่มต้นระบบเครือข่ายอินเทอร์เน็ตที่ทำงานช้าและการสื่อสารยังเป็นการส่งข้อมูลแบบทางเดียว (Web 1.0) หรือสองทางในปริมาณน้อย เน้นคอมพิวเตอร์เป็นศูนย์กลาง
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD 2: AGE OF INTELLIGENCE -->
+                <div class="bg-white rounded-xl border border-slate-300 shadow-sm overflow-hidden flex flex-col justify-between">
+                    <div>
+                        <!-- Header Era -->
+                        <div class="bg-slate-700 text-amber-100 p-4 border-b border-slate-200">
+                            <span class="text-xs bg-amber-600 text-slate-900 px-2 py-1 rounded font-bold uppercase tracking-wider">Era 2</span>
+                            <h3 class="text-xl font-bold mt-1">Age of Intelligence</h3>
+                            <span class="text-xs text-amber-400 block font-mono">Period: 2000 – Present</span>
+                        </div>
+
+                        <!-- Graphical Asset Container (SVG illustration of Modern Smartphone, Cloud, AI Neural brain) -->
+                        <div class="bg-amber-50/20 p-6 flex justify-center items-center border-b border-slate-100 relative h-64">
+                            <!-- Premium Custom Built Modern Intelligence Technology SVG -->
+                            <svg class="w-52 h-52" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <!-- Background Circle -->
+                                <circle cx="100" cy="100" r="85" fill="#fffbeb" />
+                                <circle cx="100" cy="100" r="80" stroke="#fef3c7" stroke-width="2" />
+                                
+                                <!-- Cloud server simulation in background -->
+                                <path d="M120 70 C120 59, 137 59, 142 66 C150 64, 158 72, 154 81 C160 83, 160 92, 152 95 C152 98, 118 98, 120 90 Z" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="1.5" />
+
+                                <!-- Floating Smart Brain / AI Nodes -->
+                                <g transform="translate(10, -5)" opacity="0.95">
+                                    <!-- Neural connection paths -->
+                                    <line x1="85" y1="50" x2="115" y2="40" stroke="#f59e0b" stroke-width="1.5" />
+                                    <line x1="115" y1="40" x2="135" y2="60" stroke="#f59e0b" stroke-width="1.5" />
+                                    <line x1="85" y1="50" x2="95" y2="75" stroke="#f59e0b" stroke-width="1.5" />
+                                    <line x1="95" y1="75" x2="135" y2="60" stroke="#f59e0b" stroke-width="1.5" />
+                                    <line x1="95" y1="75" x2="115" y2="90" stroke="#f59e0b" stroke-width="1.5" />
+                                    
+                                    <!-- Node Dots -->
+                                    <circle cx="85" cy="50" r="5" fill="#f59e0b" />
+                                    <circle cx="115" cy="40" r="7" fill="#d97706" />
+                                    <circle cx="135" cy="60" r="5" fill="#f59e0b" />
+                                    <circle cx="95" cy="75" r="8" fill="#b45309" />
+                                    <circle cx="115" cy="90" r="4" fill="#f59e0b" />
+                                    
+                                    <circle cx="85" cy="50" r="8" stroke="#f59e0b" stroke-width="1" opacity="0.5" />
+                                    <circle cx="95" cy="75" r="12" stroke="#b45309" stroke-width="1" opacity="0.5" />
+                                </g>
+
+                                <!-- Modern Frameless Smartphone -->
+                                <rect x="55" y="70" width="65" height="110" rx="12" fill="#1e293b" stroke="#334155" stroke-width="3" />
+                                <!-- Phone Screen -->
+                                <rect x="58" y="74" width="59" height="102" rx="9" fill="#0f172a" />
+                                
+                                <!-- Futuristic hologram light coming out of screen -->
+                                <path d="M58 85 L35 45 L115 25 L117 85 Z" fill="url(#hologram-grad)" opacity="0.15" />
+                                
+                                <!-- Simulated App Icons and UI on Phone -->
+                                <rect x="64" y="82" width="12" height="12" rx="3" fill="#3b82f6" />
+                                <rect x="81" y="82" width="12" height="12" rx="3" fill="#10b981" />
+                                <rect x="98" y="82" width="12" height="12" rx="3" fill="#f59e0b" />
+                                <rect x="64" y="99" width="46" height="6" rx="2" fill="#475569" />
+                                
+                                <!-- AI Assistant Chat Bubble simulation -->
+                                <rect x="64" y="112" width="35" height="14" rx="4" fill="#3b82f6" />
+                                <circle cx="103" cy="119" r="3" fill="#f59e0b" />
+                                <rect x="74" y="132" width="38" height="14" rx="4" fill="#334155" />
+                                
+                                <!-- Speaker bar at the top -->
+                                <line x1="82" y1="72" x2="93" y2="72" stroke="#64748b" stroke-width="1.5" stroke-linecap="round" />
+                                <!-- Sleek Home Indicator line -->
+                                <line x1="77" y1="172" x2="98" y2="172" stroke="#94a3b8" stroke-width="2" stroke-linecap="round" />
+                            </svg>
+                            <!-- Linear Gradient for Hologram effect -->
+                            <svg class="hidden">
+                                <defs>
+                                    <linearGradient id="hologram-grad" x1="0%" y1="100%" x2="50%" y2="0%">
+                                        <stop offset="0%" stop-color="#3b82f6" stop-opacity="0" />
+                                        <stop offset="100%" stop-color="#f59e0b" stop-opacity="1" />
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                            <span class="absolute bottom-3 right-4 bg-amber-600 text-slate-900 font-bold text-[10px] px-2 py-0.5 rounded">AI & Cloud Era</span>
+                        </div>
+
+                        <!-- Brief Descriptions section (Editable & Answer Key View) -->
+                        <div class="p-6">
+                            <h4 class="font-bold text-lg text-slate-800 flex items-center gap-2">
+                                <i data-lucide="file-text" class="w-5 h-5 text-amber-600"></i>
+                                Handdrawn Concept / Brief Description:
+                            </h4>
+                            
+                            <div class="mt-4 p-4 rounded-lg bg-amber-50/50 border border-amber-200/60 leading-relaxed text-slate-800">
+                                <div class="font-bold text-xs uppercase tracking-wide text-amber-800 mb-1">Answer Key Outline (English):</div>
+                                <p class="text-sm">
+                                    "Students should draw a modern smartphone with multiple camera lenses, a cloud server system, virtual reality headsets, or smart AI robots. The description must focus on <strong class="text-slate-900">intelligent, real-time feedback (Web 3.0/AI)</strong>, instant global connectivity, cloud database storage, and machines predicting human actions using neural networks."
+                                </p>
+                                
+                                <div class="mt-4 pt-4 border-t border-dashed border-amber-300/60 font-bold text-xs uppercase tracking-wide text-amber-800 mb-1 thai-font">
+                                    แนวทางคำตอบเฉลยภาษาไทย (Thai Guide):
+                                </div>
+                                <p class="text-xs text-slate-700 leading-relaxed thai-font">
+                                    นักเรียนสามารถวาดภาพ <strong>สมาร์ทโฟนสมัยใหม่ (ไร้ขอบ มีกล้องหลายเลนส์) อุปกรณ์ VR สัญลักษณ์คลาวด์ หรือสมองกล AI/หุ่นยนต์อัจฉริยะ</strong> 
+                                    โดยคำอธิบายควรระบุว่า: ยุคนี้ใช้ระบบเชื่อมต่อไร้สายความเร็วสูง การประมวลผลบนคลาวด์ เทคโนโลยีเรียนรู้ด้วยตนเองของระบบคอมพิวเตอร์ และการตัดสินใจร่วมแทนมนุษย์
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Conceptual Breakdown & Summary Table -->
+            <div class="p-6 bg-slate-100 border-t border-slate-200">
+                <h3 class="text-xl font-bold text-slate-800 mb-4 flex items-center gap-2">
+                    <i data-lucide="compass" class="w-5 h-5 text-amber-600"></i>
+                    Bilingual Comparison Reference (สำหรับครูและนักเรียนบันทึกสรุป)
+                </h3>
+                
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse bg-white rounded-lg overflow-hidden shadow-sm">
+                        <thead>
+                            <tr class="bg-slate-800 text-white text-xs uppercase tracking-wider">
+                                <th class="p-4 border border-slate-700">Feature (ลักษณะเด่น)</th>
+                                <th class="p-4 border border-slate-700 bg-slate-700 text-amber-100">Age of Information (1950-2000)</th>
+                                <th class="p-4 border border-slate-700 bg-amber-900/40 text-amber-100">Age of Intelligence (2000-Present)</th>
+                            </tr>
+                        </thead>
+                        <tbody class="text-sm">
+                            <tr class="border-b border-slate-200 hover:bg-slate-50">
+                                <td class="p-4 font-bold text-slate-700 border-r border-slate-200">Core Driver <br><span class="text-xs text-slate-400 font-normal thai-font">(ตัวขับเคลื่อนหลัก)</span></td>
+                                <td class="p-4">Silicon Microprocessors & Web 1.0 <br><span class="text-xs text-slate-500 thai-font">(ไมโครโพรเซสเซอร์และการเริ่มใช้อินเทอร์เน็ต)</span></td>
+                                <td class="p-4 font-semibold text-slate-900">Artificial Intelligence, Big Data & IoT <br><span class="text-xs text-slate-500 thai-font">(ปัญญาประดิษฐ์ บิ๊กดาต้า และอินเทอร์เน็ตของสรรพสิ่ง)</span></td>
+                            </tr>
+                            <tr class="border-b border-slate-200 hover:bg-slate-50">
+                                <td class="p-4 font-bold text-slate-700 border-r border-slate-200">Interaction <br><span class="text-xs text-slate-400 font-normal thai-font">(รูปแบบปฏิสัมพันธ์)</span></td>
+                                <td class="p-4">Human-to-Computer instruction <br><span class="text-xs text-slate-500 thai-font">(มนุษย์ต้องป้อนรหัสคำสั่งเข้าหาเครื่องคอมพิวเตอร์)</span></td>
+                                <td class="p-4 font-semibold text-slate-900">Automated machine-to-machine & predictive suggestions <br><span class="text-xs text-slate-500 thai-font">(เครื่องจักรทำแทน แนะนำ และเรียนรู้พฤติกรรมอัตโนมัติ)</span></td>
+                            </tr>
+                            <tr class="hover:bg-slate-50">
+                                <td class="p-4 font-bold text-slate-700 border-r border-slate-200">Data Storage <br><span class="text-xs text-slate-400 font-normal thai-font">(การจัดเก็บข้อมูล)</span></td>
+                                <td class="p-4">Local floppy disks, hard drives, cassettes <br><span class="text-xs text-slate-500 thai-font">(แผ่นดิสก์พกพา ม้วนเทป ฮาร์ดดิสก์แบบเชื่อมต่อตรง)</span></td>
+                                <td class="p-4 font-semibold text-slate-900">Decentralized Cloud Computing Servers <br><span class="text-xs text-slate-500 thai-font">(การบันทึกข้อมูลแบบไร้สายบนระบบ คลาวด์คอมพิวติ้ง)</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- BILINGUAL EXTENSION: COMPREHENSION SELF-QUIZ -->
+        <section class="bg-gradient-to-br from-slate-900 to-slate-800 text-white rounded-xl shadow-lg border border-slate-700 overflow-hidden no-print">
+            <div class="p-6 md:p-8">
+                <div class="flex items-center gap-3 mb-4">
+                    <span class="p-2 bg-amber-500 text-slate-950 rounded-lg">
+                        <i data-lucide="graduation-cap" class="w-6 h-6"></i>
+                    </span>
+                    <div>
+                        <h3 class="text-xl font-bold text-amber-400">Classroom Interactive Checkpoint</h3>
+                        <p class="text-xs text-slate-300 thai-font">ทดสอบความเข้าใจด่วนเพื่อเตรียมตัวสอบกลางภาค (ม.9 EP)</p>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6">
+                    <div class="bg-slate-800/80 p-5 rounded-lg border border-slate-700">
+                        <p class="text-sm text-amber-300 font-semibold uppercase tracking-wider mb-2">Question 1:</p>
+                        <p class="text-base font-semibold leading-relaxed">
+                            Which technology concept refers to "minimal human help" to operate machinery?
+                        </p>
+                        <p class="text-xs text-slate-400 mt-1 mb-4 thai-font">เทคโนโลยีใดที่มีความหมายเกี่ยวกับ "การใช้กำลังแรงงานมนุษย์ควบคุมน้อยที่สุดในการทำงาน"?</p>
+                        
+                        <div class="space-y-2">
+                            <button onclick="answerQuiz(1, 'wrong')" class="w-full text-left p-3 rounded bg-slate-700 hover:bg-slate-600 transition text-sm flex justify-between items-center">
+                                <span>A) Innovation (นวัตกรรม)</span>
+                                <i data-lucide="circle" class="w-4 h-4 text-slate-400"></i>
+                            </button>
+                            <button onclick="answerQuiz(1, 'correct')" class="w-full text-left p-3 rounded bg-slate-700 hover:bg-slate-600 transition text-sm flex justify-between items-center">
+                                <span>B) Automation (ระบบอัตโนมัติ)</span>
+                                <i data-lucide="circle" class="w-4 h-4 text-slate-400"></i>
+                            </button>
+                            <button onclick="answerQuiz(1, 'wrong')" class="w-full text-left p-3 rounded bg-slate-700 hover:bg-slate-600 transition text-sm flex justify-between items-center">
+                                <span>C) Industry (อุตสาหกรรม)</span>
+                                <i data-lucide="circle" class="w-4 h-4 text-slate-400"></i>
+                            </button>
+                        </div>
+                        <p id="feedback-q1" class="mt-3 text-xs font-bold hidden"></p>
+                    </div>
+
+                    <div class="bg-slate-800/80 p-5 rounded-lg border border-slate-700">
+                        <p class="text-sm text-amber-300 font-semibold uppercase tracking-wider mb-2">Question 2:</p>
+                        <p class="text-base font-semibold leading-relaxed">
+                            Which era describes the widespread use of cloud computing, smart robotics, and big data?
+                        </p>
+                        <p class="text-xs text-slate-400 mt-1 mb-4 thai-font">ยุคใดที่เกี่ยวข้องกับคลาวด์คอมพิวติ้ง หุ่นยนต์อัจฉริยะ และการประมวลผลข้อมูลขนาดใหญ่?</p>
+                        
+                        <div class="space-y-2">
+                            <button onclick="answerQuiz(2, 'wrong')" class="w-full text-left p-3 rounded bg-slate-700 hover:bg-slate-600 transition text-sm flex justify-between items-center">
+                                <span>A) Age of Information (ยุคสารสนเทศ)</span>
+                                <i data-lucide="circle" class="w-4 h-4 text-slate-400"></i>
+                            </button>
+                            <button onclick="answerQuiz(2, 'correct')" class="w-full text-left p-3 rounded bg-slate-700 hover:bg-slate-600 transition text-sm flex justify-between items-center">
+                                <span>B) Age of Intelligence (ยุคปัญญาประดิษฐ์)</span>
+                                <i data-lucide="circle" class="w-4 h-4 text-slate-400"></i>
+                            </button>
+                        </div>
+                        <p id="feedback-q2" class="mt-3 text-xs font-bold hidden"></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="max-w-6xl mx-auto px-4 mt-12 text-center text-slate-500 text-xs thai-font">
+        <p>This Answer Key & Interactive study layout is designed to accompany Module 1 Page 4 textbook units.</p>
+        <p class="mt-1">© 2026 Bilingual Education Program Support. Prepared for Grade 9 Science & Technology units.</p>
+    </footer>
+
+    <!-- LOGIC FOR MATCHING GAME & REVELATION -->
+    <script>
+        // Init Lucide Icons
+        lucide.createIcons();
+
+        // Audio Speech Synthesis
+        function speakText(text) {
+            if ('speechSynthesis' in window) {
+                const utterance = new SpeechSynthesisUtterance(text);
+                utterance.lang = 'en-US';
+                utterance.rate = 0.85;
+                window.speechSynthesis.speak(utterance);
+            }
+        }
+
+        // Student Interactive State
+        let selectedTermId = null;
+        let selectedDefLetter = null;
+        
+        // Correct answers map
+        const correctAnswers = {
+            1: 'C',
+            2: 'E',
+            3: 'B',
+            4: 'A',
+            5: 'D'
+        };
+
+        // Student's ongoing practice answers
+        let studentAnswers = {
+            1: null,
+            2: null,
+            3: null,
+            4: null,
+            5: null
+        };
+
+        function selectTerm(id) {
+            // Remove previous active outline from all terms
+            document.querySelectorAll('.term-card').forEach(el => {
+                el.classList.remove('border-amber-500', 'bg-amber-50/50');
+            });
+
+            selectedTermId = id;
+            const selectedCard = document.querySelector(`.term-card[data-id="${id}"]`);
+            selectedCard.classList.add('border-amber-500', 'bg-amber-50/50');
+            
+            // If definition was selected, perform pairing
+            if (selectedDefLetter) {
+                pairTerms(selectedTermId, selectedDefLetter);
+            }
+        }
+
+        function selectDefinition(letter) {
+            // Remove active style from all definition cards
+            document.querySelectorAll('.definition-card').forEach(el => {
+                el.classList.remove('border-amber-500', 'bg-amber-50/50');
+            });
+
+            selectedDefLetter = letter;
+            const selectedCard = document.querySelector(`.definition-card[data-letter="${letter}"]`);
+            selectedCard.classList.add('border-amber-500', 'bg-amber-50/50');
+
+            // If term was selected, perform pairing
+            if (selectedTermId) {
+                pairTerms(selectedTermId, selectedDefLetter);
+            }
+        }
+
+        function pairTerms(termId, defLetter) {
+            studentAnswers[termId] = defLetter;
+            
+            // Update the index badge in the term card UI
+            const badge = document.getElementById(`index-badge-${termId}`);
+            badge.textContent = defLetter;
+            badge.className = "w-6 h-6 rounded-full bg-amber-600 text-white flex items-center justify-center font-bold text-xs";
+
+            // Highlight clean slate states
+            document.querySelectorAll('.term-card').forEach(el => el.classList.remove('border-amber-500', 'bg-amber-50/50'));
+            document.querySelectorAll('.definition-card').forEach(el => el.classList.remove('border-amber-500', 'bg-amber-50/50'));
+
+            // Clear internal selection state
+            selectedTermId = null;
+            selectedDefLetter = null;
+        }
+
+        function checkMatchPractice() {
+            let correctCount = 0;
+            for (let termId in correctAnswers) {
+                const termCard = document.querySelector(`.term-card[data-id="${termId}"]`);
+                const feedback = termCard.querySelector('.feedback-icon');
+                
+                if (studentAnswers[termId] === correctAnswers[termId]) {
+                    correctCount++;
+                    termCard.classList.add('border-emerald-500', 'bg-emerald-50/30');
+                    termCard.classList.remove('border-red-500', 'bg-red-50/30');
+                    feedback.classList.remove('hidden');
+                    feedback.innerHTML = '<i data-lucide="check-circle-2" class="w-5 h-5 text-emerald-600"></i>';
+                } else if (studentAnswers[termId] !== null) {
+                    termCard.classList.add('border-red-500', 'bg-red-50/30');
+                    termCard.classList.remove('border-emerald-500', 'bg-emerald-50/30');
+                    feedback.classList.remove('hidden');
+                    feedback.innerHTML = '<i data-lucide="x-circle" class="w-5 h-5 text-red-500"></i>';
+                }
+            }
+            lucide.createIcons();
+        }
+
+        function resetMatchPractice() {
+            studentAnswers = { 1: null, 2: null, 3: null, 4: null, 5: null };
+            document.querySelectorAll('.term-card').forEach(el => {
+                el.className = "term-card p-4 rounded-lg border-2 border-slate-100 bg-slate-50 hover:border-amber-300 transition-all cursor-pointer flex justify-between items-center";
+                const badge = el.querySelector('[id^="index-badge-"]');
+                badge.textContent = "___";
+                badge.className = "w-6 h-6 rounded-full bg-slate-200 text-slate-700 flex items-center justify-center font-bold text-xs";
+                el.querySelector('.feedback-icon').classList.add('hidden');
+            });
+            document.querySelectorAll('.definition-card').forEach(el => {
+                el.className = "definition-card p-4 rounded-lg border-2 border-slate-100 bg-white hover:border-slate-300 transition-all cursor-pointer";
+                el.querySelector('.answer-badge').classList.add('hidden');
+            });
+            selectedTermId = null;
+            selectedDefLetter = null;
+        }
+
+        function revealAllVocabularyAnswers() {
+            resetMatchPractice();
+            for (let termId in correctAnswers) {
+                pairTerms(termId, correctAnswers[termId]);
+            }
+            document.querySelectorAll('.answer-badge').forEach(badge => badge.classList.remove('hidden'));
+            checkMatchPractice();
+        }
+
+        // Global Toggle All Answers
+        let answersRevealed = false;
+        function toggleAllAnswers() {
+            if (!answersRevealed) {
+                revealAllVocabularyAnswers();
+                answersRevealed = true;
+            } else {
+                resetMatchPractice();
+                answersRevealed = false;
+            }
+        }
+
+        // Quiz Logic
+        function answerQuiz(qNum, result) {
+            const feedbackEl = document.getElementById(`feedback-q${qNum}`);
+            feedbackEl.classList.remove('hidden');
+            if (result === 'correct') {
+                feedbackEl.textContent = "Correct! ยอดเยี่ยมมาก คําตอบนี้ถูกต้อง!";
+                feedbackEl.className = "mt-3 text-xs font-bold text-emerald-400 thai-font";
+            } else {
+                feedbackEl.textContent = "Try again. ลองทบทวนเปรียบเทียบคําสำคัญอีกครั้ง!";
+                feedbackEl.className = "mt-3 text-xs font-bold text-rose-400 thai-font";
+            }
+        }
+    </script>
+</body>
+</html>
